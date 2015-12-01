@@ -74,7 +74,7 @@ Man kann einstellen, ob die obere Regalreihe hinzugefügt werden soll.
 * Wertebereich: true, false
 
 # Powertrank
-Fügt dem Spiel ein neues Item "Powertrank" hinzu. Es sieht aus wie Bier und kann auch in der Brauerei hergestellt werden (1x Pilzstamm, 6x Raupe). Die Werte sind besser als beim Bier:
+Fügt dem Spiel ein neues Item "Powertrank" hinzu ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=72)). Es sieht aus wie Bier und kann auch in der Brauerei hergestellt werden (1x Pilzstamm, 6x Raupe). Die Werte sind besser als beim Bier:
 * beim Bier: {{atr_Hitpoints -0.01} {atr_Mood 0.3} {atr_Nutrition 0.03} {atr_Alertness -0.1}}
 * beim Powertrank: {{atr_Mood 0.5} {atr_Nutrition 0.05} {atr_Alertness 0.5}}
 
@@ -83,5 +83,26 @@ Fügt dem Spiel ein neues Item "Powertrank" hinzu. Es sieht aus wie Bier und kan
 Entfernt den abgerundeten schwarzen Rand des Spiels.
 
 # RareResources
+Man kann damit selbst seltene Ressourcen herstellen. ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=41))
+* Steinmetz aus 9 Steinen > 1 Eisenerz
+* Schmelze aus 9 Pilzstamm > 1 Kohle
+* Schmelze aus 9 Eisenerz > 1 Golderz
+* Hochofen aus 6 Stein > 1 Eisenerz
+* Hochofen aus 6 Pilzstamm > 1 Kohle
+* Dampfhammer aus 6 Eisenerz > 1 Golderz
+* Dampfhammer aus 6 Kohle > 1 Kristallerz
+
+Kleiner Zusatz:
+* beim Hochofen kam an der Seite immer ein Eisen-Barren heraus. Hier wurde ein Kohlestück eingefügt.
+
 # Schubkarre
+Es wird ein neues Transport-Item "Schubkarre" dem Spiel hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=70)). Man kann die Schubkarre im Sägewerk für 4x Pilzstamm und 1x Eisen herstellen. Sie erweitert das Inventar eines Wiggles um 6 Plätze und kann zusätzlich zur (Großen) Holzkiepe getragen werden. Leider ist die Animation in der .3db nicht implementiert worden und daher sieht es etwas merkwürdig aus, wenn ein Wiggle damit rumläuft. Aber was tut man nicht alles für ein größeres Inventar. :)
+
 # Zwergenstatistik
+Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163))
+* Im Untermenü "Standard" kann nach Name, Gesundheit, Ernährung, Aufmerksamkeit, Stimmung, Alter sortiert werden.
+* Im Untermenü "Produktion" kann nach Name, Nahrung, Holz, Steine, Metalle, Transport, Alchemie, Service sortiert werden.
+* Im Untermenü "Kampf" kann nach Name, Kampf, Einhänder, Zweihänder, Verteidung, Ballisitk, Kungfu sortiert werden.
+* Die gewählte Sortierung wird beibehalten über alle 6 Untermenüs "Standard", "Produktion", "Kampf", "Inventory", "Familie".
+* Es kann nur in einer Reihenfolge sortiert werden.
+* [kleine Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163#p789)
