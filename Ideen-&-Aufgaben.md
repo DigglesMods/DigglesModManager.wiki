@@ -17,7 +17,7 @@
 * Aufgabe: Finde heraus, ob dies ein Bug des Spiels ist oder ein Feature ;)
 
 ### Wiggle-Aufgaben-Vergessen-Bug?
-* Problem beim Aufbauen/Abbauen von Gebäuden in späteren Welten
+* Problem beim Aufbauen/Abbauen von Gebäuden in späteren Welten ([wiggles.kochstudio.de](http://web.archive.org/web/20040531131942/http://wiggles-kochstudio.de/forum/read.php?f=28&i=2456&t=2456))
 * Problem beim Krankenhaus: "kranker" Wiggle legt sich nicht ins Bett ([wiggles-kochstudio.de (engl.)](http://web.archive.org/web/20040925133938/http://wiggles-kochstudio.de/forum/read.php?f=32&i=98&t=98))
 * Aufgabe: Finde heraus, was es damit auf sich hat.
 
