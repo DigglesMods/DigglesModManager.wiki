@@ -31,13 +31,13 @@ Verschiebt die Populationsgrenze. D. h. man kann bestimmen, wie viele Wiggle man
 * Wertebereich: 18-99
 
 ### MIN_EXP
-Verändert das Start-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert muss kleiner als MAX_EXP sein! (es werden noch zwei Nullen der Zahl hinzugefügt)
+Verändert das Start-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nicht größer als MAX_EXP sein! (es werden noch zwei Nullen der Zahl hinzugefügt)
 * Typ: int (Zahl)
 * Standard-Spiel-Wert: 1 (entspricht 100 im Spiel)
 * Wertebereich: 1-999
 
 ### MAX_EXP
-Verändert das Maximal-Erfahrungs-Maximum der Wiggle. (es werden noch zwei Nullen der Zahl hinzugefügt)
+Verändert das Maximal-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nicht kleiner als MIN_EXP sein! (es werden noch zwei Nullen der Zahl hinzugefügt)
 * Typ: int (Zahl)
 * Standard-Spiel-Wert: 2 (entspricht 200 im Spiel)
 * Wertebereich: 1-999
@@ -108,6 +108,9 @@ Kleiner Zusatz:
 
 # Schubkarre
 Es wird ein neues Transport-Item "Schubkarre" dem Spiel hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=70)). Man kann die Schubkarre im Sägewerk für 4x Pilzstamm und 1x Eisen herstellen. Sie erweitert das Inventar eines Wiggles um 6 Plätze und kann zusätzlich zur (Großen) Holzkiepe getragen werden. Leider ist die Animation in der .3db nicht implementiert worden und daher sieht es etwas merkwürdig aus, wenn ein Wiggle damit rumläuft. Aber was tut man nicht alles für ein größeres Inventar. :)
+
+# Steintür
+Es wird ein neues Gebäude "Steintür" hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=29#p48)). Man kann die Steintür im Steinmetz für 1x Pilzstamm und 3x Stein herstellen. Sie hat einen Hitpoint-Wert von 5. (Im Vergleich: Holztür hat einen Hitpoint-Wert von 3 und die Metalltür von 7)
 
 # Zwergenstatistik
 Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163))
