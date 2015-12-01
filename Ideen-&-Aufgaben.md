@@ -1,5 +1,6 @@
 # Aufgaben
 * Produktionsstatistik-Mod und BugFix-Mod vertragen sich nicht bzw. sind nur in einer bestimmten Reihenfolge ausführbar -> ändern!
+* Produktionsstatistik Bug im Manager beheben (wenn Wiggle stirbt, der einen Erfahrungsbereich zugewiesen hatte, geht Manager nicht mehr)
 * SpielEinstellungsMod erweitern um Pilz-Wachstum und Pilzausschüttung ([Pilz-Mod von SosTheKing](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=101))
 
 # Ideen & Bugs
