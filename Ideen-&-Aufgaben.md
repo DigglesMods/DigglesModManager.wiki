@@ -10,13 +10,6 @@
 * [Beschreibung im alten wiggles-kochstudio.de Beitrag 3](http://web.archive.org/web/20040429203228/http://wiggles-kochstudio.de/forum/read.php?f=13&i=98&t=98)
 * Aufgabe: Bug beheben in der BugFix-Mod
 
-### Dauerschwangerschaft Bug?
-* ich habe in einigen Foren gelesen, dass die Wiggle-Damen manchmal verrückt spielen und dauerschwanger sind.
-* [foren-city.de Beitrag](http://web.archive.org/web/20091001091555/http://wiggles.foren-city.de/topic,207,-wiggle-dauerschwanger.html)
-* [wiggles-kochstudio.de](http://web.archive.org/web/20040429203228/http://wiggles-kochstudio.de/forum/read.php?f=13&i=98&t=98)
-* [forum-aktiv.de Beitrag](http://wiggles.forum-aktiv.com/t4-dauerschwangerschaft)
-* Aufgabe: Finde heraus, ob dies ein Bug des Spiels ist oder ein Feature ;)
-
 ### Wiggle-Aufgaben-Vergessen-Bug?
 * Problem beim Aufbauen/Abbauen von Gebäuden in späteren Welten ([wiggles.kochstudio.de](http://web.archive.org/web/20040531131942/http://wiggles-kochstudio.de/forum/read.php?f=28&i=2456&t=2456), [wiggles-kochstudio.de](http://web.archive.org/web/20040429203228/http://wiggles-kochstudio.de/forum/read.php?f=13&i=98&t=98))
 * Problem beim Krankenhaus: "kranker" Wiggle legt sich nicht ins Bett ([wiggles-kochstudio.de (engl.)](http://web.archive.org/web/20040925133938/http://wiggles-kochstudio.de/forum/read.php?f=32&i=98&t=98))
