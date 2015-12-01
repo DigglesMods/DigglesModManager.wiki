@@ -39,5 +39,5 @@
 
 ### weitere Ideen:
 * Sonnenbillen-Mod ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=71#p271))
-* Texturen verbessern (siehe auch [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=7&t=98))
+* Texturen verbessern (siehe auch [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=7&t=98) [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=56))
 * [SammelThread im alten foren-city.de-Forum](http://web.archive.org/web/20090519021049/http://wiggles.foren-city.de/topic,94,-modding-vorschlaege.html)
