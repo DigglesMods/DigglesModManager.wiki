@@ -1,5 +1,6 @@
 # Aufgaben
 * Produktionsstatistik-Mod und BugFix-Mod vertragen sich nicht bzw. sind nur in einer bestimmten Reihenfolge ausführbar -> ändern!
+* SpielEinstellungsMod erweitern um Pilz-Wachstum und Pilzausschüttung ([Pilz-Mod von SosTheKing](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=101))
 
 # Ideen & Bugs
 
@@ -21,3 +22,9 @@
 ### F9-Tasten-Mod
 * Wiggles lassen bei F9 alles fallen -> Wiggles lassen bei F9 alles bis auf beste Holzkiepe, beste Waffe, Reithamster (und schubkarre) fallen
 * Aufgabe: Mod erstellen!
+
+### Wiggle-Skin-Änderung
+* Die Kampagne mit anderen Wiggle Skins spielen
+* [foren-city.de Beitrag](http://web.archive.org/web/20090519045732/http://wiggles.foren-city.de/topic,95,-mod-clan-mod.html)
+* Achtung es gab einige Probleme in der Kampagne
+* Aufgabe: Mod erstellen
