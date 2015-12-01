@@ -14,6 +14,8 @@ Die Obergrenze des Attributs GnomeAge beträgt 1.000.000 Spielsekunden (278 Spie
 
 -> Behoben, indem die Events nun korrekt deklariert wurden und noch eine Sicherheitsabfrage eingebaut wurde, sodass eine Wiggle-Dame bei einer Schwangerschaft nicht zweimal gebärt.
 
+-> Ob es daran lag, kann man nicht sagen, da man das schwer testen kann. Hoffentlich treten nun keine Dauerschwangerschaften mehr auf.
+
 
 ### Kleine Schreibfehler im Quellcode
 * KI der Computergegner hatte einen Syntaxfehler
