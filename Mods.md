@@ -104,7 +104,7 @@ Man kann damit selbst seltene Ressourcen herstellen. ([nach Chris1231 Anleitung]
 * Dampfhammer aus 6 Kohle > 1 Kristallerz
 
 Kleiner Zusatz:
-* beim Hochofen kam an der Seite immer ein Eisen-Barren heraus. Hier wurde ein Kohlestück eingefügt.
+* beim Hochofen kam an der Seite immer ein Eisen-Barren heraus. Hier wurde bei der Kohleherstellung ein Kohlestück und bei der Eisenerzherstellung ein Eisenerzstück eingefügt.
 
 # Schubkarre
 Es wird ein neues Transport-Item "Schubkarre" dem Spiel hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=70)). Man kann die Schubkarre im Sägewerk für 4x Pilzstamm und 1x Eisen herstellen. Sie erweitert das Inventar eines Wiggles um 6 Plätze und kann zusätzlich zur (Großen) Holzkiepe getragen werden. Leider ist die Animation in der .3db nicht implementiert worden und daher sieht es etwas merkwürdig aus, wenn ein Wiggle damit rumläuft. Aber was tut man nicht alles für ein größeres Inventar. :)
