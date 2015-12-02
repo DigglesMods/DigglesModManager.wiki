@@ -23,6 +23,7 @@
 
 ### F9-Tasten-Mod
 * Wiggles lassen bei F9 alles fallen -> Wiggles lassen bei F9 alles bis auf beste Holzkiepe, beste Waffe, Reithamster (und schubkarre) fallen
+* [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)
 * Aufgabe: Mod erstellen!
 
 ### Wiggle-Skin-Änderung
