@@ -2,6 +2,7 @@
 * Produktionsstatistik-Mod und BugFix-Mod vertragen sich nicht bzw. sind nur in einer bestimmten Reihenfolge ausführbar -> ändern!
 * Produktionsstatistik Bug im Manager beheben (wenn Wiggle stirbt, der einen Erfahrungsbereich zugewiesen hatte, geht Manager nicht mehr)
 * SpielEinstellungsMod erweitern um Pilz-Wachstum und Pilzausschüttung ([Pilz-Mod von SosTheKing](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=101))
+* Tip von Carsten Orthbandt: _"Wäre es nicht sicherer, das "normale" PatchDiff-Format zu benutzen? Die Suchen-Ersetzen-Methode ist u.U. zu unscharf, um Änderungen korrekt abzubilden. Sie benutzen ja schon Github und damit wohl auch git selbst. Das Format, dass "git diff" ausspuckt ist das reguläre patch-diff-Format."_
 
 # Ideen & Bugs
 
