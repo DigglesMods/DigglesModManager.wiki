@@ -8,7 +8,62 @@
 * Pannier wrong drain
 * Dwarf statistics, one function was declare twice.
 
+# ChangeGameSettings
+Change some game settings:
+### MAX_AGE 
+Changes the max age of the dwarfs
+* Type: int
+* Standard-Game-Value: 24
+* Numbers between: 12-999
+
+### POP_SOLL
+![Grafic of dwarf population](http://wiggles.ruka.at/forum/download/file.php?id=44)
+Moves the population border. That means you can set how much dwarf you can have at the same time. (You move the graph from 0,6 up or down)
+* Type: int
+* Standard-Game-Value: 22
+* Numbers between: 18-99
+
+### MIN_EXP
+Changes the beginning experience maximum of dwarfs. (the value will multiply with 100) Attention: The value must not be greater than MAX_EXP!
+* Typ: int
+* Standard-Game-Value: 1 (is 100 in game)
+* Numbers between: 1-999
+
+### MAX_EXP
+Changes the experience maximum of dwarfs. (the value will multiply with 100) Attention: The value must not be smaller than MIN_EXP!
+* Typ: int
+* Standard-Game-Value: 2 (is 200 in game)
+* Numbers between: 1-999
+
 # CommandF9
+Changes the F9 command.
+### TOOLS
+If is checked, do not drop tools.
+* Typ: bool
+* Values can be: True, False
+### WEAPONS
+If is checked, do not drop weapons or shields.
+* Typ: bool
+* Values can be: True, False
+### MOVEMENT
+If is checked, do not drop Reithamster or Hoverboard.
+* Typ: bool
+* Values can be: True, False
+### TRANSPORT
+If is checked, do not drop Holzkiepe or Grosse_Holzkiepe (or Schubkarren).
+* Typ: bool
+* Values can be: True, False
+### MULTIPLE_ITEMS
+If is checked, a dwarf drops all (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-items except of one.
+* Typ: bool
+* Values can be: True, False
+### LOWER_ITEMS
+If is checked, a dwarf drops all lower or unsusable items (WEAPONS, MOVEMENT, TRANSPORT). 
+Example 1: Inventory has Retihamster and Hoverboard -> Reithamster will dropped
+Example 2: Inventory has Keule and Sword, Dwarf has Weapon Exp of 0 -> Sword will dropped
+Example 3: Inventory has Keule and Sword, Dwarf has Weapon Exp of 10 -> Keule will dropped
+* Typ: bool
+* Values can be: True, False
 
 # Lagerverbesserung (better storage)
 * you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
