@@ -53,7 +53,7 @@ Verändert das Maximal-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nic
 * Wertebereich: 1-999
 
 # CommandF9
-Ändert das F9-Kommando
+Ändert das F9-Kommando. Idee von Abys ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)). 
 
 ### TOOLS
 Wenn es aktiviert ist, werden keine Werkeuge abgeworfen.
