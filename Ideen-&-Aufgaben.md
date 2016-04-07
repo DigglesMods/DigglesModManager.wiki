@@ -21,11 +21,6 @@
 * [foren-city.de-Beitrag Seite 1](http://web.archive.org/web/20091219101910/http://wiggles.foren-city.de/topic,168,-wiggles-multiplayer.html)
 * [foren-city.de-Beitrag Seite 2](http://web.archive.org/web/20100305140937/http://wiggles.foren-city.de/topic,168,15,-wiggles-multiplayer.html)
 
-### F9-Tasten-Mod
-* Wiggles lassen bei F9 alles fallen -> Wiggles lassen bei F9 alles bis auf beste Holzkiepe, beste Waffe, Reithamster (und schubkarre) fallen
-* [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)
-* Aufgabe: Mod erstellen!
-
 ### Wiggle-Skin-Änderung
 * Die Kampagne mit anderen Wiggle Skins spielen
 * [foren-city.de Beitrag](http://web.archive.org/web/20090519045732/http://wiggles.foren-city.de/topic,95,-mod-clan-mod.html)
