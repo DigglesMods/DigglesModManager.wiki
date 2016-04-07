@@ -56,32 +56,32 @@ Verändert das Maximal-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nic
 Ändert das F9-Kommando
 
 ### TOOLS
-Wenn es aktiviert ist, wenden keine Werkeuge abgeworfen.
+Wenn es aktiviert ist, werden keine Werkeuge abgeworfen.
 * Typ: bool
 * Werte können sein: True, False
 
 ### WEAPONS
-Wenn es aktiviert ist, wenden keine Waffen oder Schilde abgeworfen.
+Wenn es aktiviert ist, werden keine Waffen oder Schilde abgeworfen.
 * Typ: bool
 * Werte können sein: True, False
 
 ### MOVEMENT
-Wenn es aktiviert ist, wenden keine Reithamster oder Hoverboards abgeworfen.
+Wenn es aktiviert ist, werden keine Reithamster oder Hoverboards abgeworfen.
 * Typ: bool
 * Werte können sein: True, False
 
 ### TRANSPORT
-Wenn es aktiviert ist, wenden keine Holzkiepen oder Große Holzkiepen (oder Schubkarren) abgeworfen.
+Wenn es aktiviert ist, werden keine Holzkiepen oder Große Holzkiepen (oder Schubkarren) abgeworfen.
 * Typ: bool
 * Werte können sein: True, False
 
 ### MULTIPLE_ITEMS
-Wenn es aktiviert ist, wenden alle bis (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände auf einen abgeworfen.
+Wenn es aktiviert ist, werden alle bis (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände auf einen abgeworfen.
 * Typ: bool
 * Werte können sein: True, False
 
 ### LOWER_ITEMS
-Wenn es aktiviert ist, wenden alle schlechteren oder nicht nutzbaren (WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände abgeworfen.
+Wenn es aktiviert ist, werden alle schlechteren oder nicht nutzbaren (WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände abgeworfen.
 
 Beispiel 1: Inventar 1 Reithamster, 1 Hoverboard > Reithamster wird abgeworfen
 
