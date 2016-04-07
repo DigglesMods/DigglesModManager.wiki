@@ -36,7 +36,7 @@ Changes the experience maximum of dwarfs. (the value will multiply with 100) Att
 * Numbers between: 1-999
 
 # CommandF9
-Changes the F9 command.
+Changes the F9 command. Idea from Abys ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)). 
 
 ### TOOLS
 If is checked, do not drop tools.
