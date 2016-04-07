@@ -83,7 +83,7 @@ Wenn es aktiviert ist, wenden alle bis (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-Geg
 ### LOWER_ITEMS
 Wenn es aktiviert ist, wenden alle schlechteren oder nicht nutzbaren (WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände abgeworfen.
 
-Beispiel 1: Inventar 1 Reithamster, 1 Hoverboard -> Reithamster wird abgeworfen
+Beispiel 1: Inventar 1 Reithamster, 1 Hoverboard > Reithamster wird abgeworfen
 
 Beispiel 2: Inventar 1 Keule, 1 Schwert; Wiggle Waffenerfahrung 0 > Schwert wird abgeworfen
 
