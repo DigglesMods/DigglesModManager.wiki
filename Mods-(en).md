@@ -65,9 +65,13 @@ If is checked, a dwarf drops all (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-items exc
 
 ### LOWER_ITEMS
 If is checked, a dwarf drops all lower or unsusable items (WEAPONS, MOVEMENT, TRANSPORT). 
+
 Example 1: Inventory has Retihamster and Hoverboard -> Reithamster will dropped
+
 Example 2: Inventory has Keule and Sword, Dwarf has Weapon Exp of 0 -> Sword will dropped
+
 Example 3: Inventory has Keule and Sword, Dwarf has Weapon Exp of 10 -> Keule will dropped
+
 * Typ: bool
 * Values can be: True, False
 
