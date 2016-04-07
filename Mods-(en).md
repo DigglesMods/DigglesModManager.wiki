@@ -8,6 +8,8 @@
 * Pannier wrong drain
 * Dwarf statistics, one function was declare twice.
 
+# CommandF9
+
 # Lagerverbesserung (better storage)
 * you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
 * you can store: Weapons, Tools (also Pannier), Potions
