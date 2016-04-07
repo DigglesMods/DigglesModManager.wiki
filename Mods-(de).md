@@ -52,6 +52,9 @@ Verändert das Maximal-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nic
 * Standard-Spiel-Wert: 2 (entspricht 200 im Spiel)
 * Wertebereich: 1-999
 
+# CommandF9
+
+
 # Lagerverbesserung
 Hier kann man mit dieser Mod differenziert auswählen, welche Items man im Lager lagern möchte.
 * Es wurde "Mineralien lagern" zu "Steine einlagern", "Kohle einlagern", "Eisen einlagern", "Gold einlagern", "Kristall einlagern".
