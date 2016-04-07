@@ -37,26 +37,32 @@ Changes the experience maximum of dwarfs. (the value will multiply with 100) Att
 
 # CommandF9
 Changes the F9 command.
+
 ### TOOLS
 If is checked, do not drop tools.
 * Typ: bool
 * Values can be: True, False
+
 ### WEAPONS
 If is checked, do not drop weapons or shields.
 * Typ: bool
 * Values can be: True, False
+
 ### MOVEMENT
 If is checked, do not drop Reithamster or Hoverboard.
 * Typ: bool
 * Values can be: True, False
+
 ### TRANSPORT
 If is checked, do not drop Holzkiepe or Grosse_Holzkiepe (or Schubkarren).
 * Typ: bool
 * Values can be: True, False
+
 ### MULTIPLE_ITEMS
 If is checked, a dwarf drops all (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-items except of one.
 * Typ: bool
 * Values can be: True, False
+
 ### LOWER_ITEMS
 If is checked, a dwarf drops all lower or unsusable items (WEAPONS, MOVEMENT, TRANSPORT). 
 Example 1: Inventory has Retihamster and Hoverboard -> Reithamster will dropped
