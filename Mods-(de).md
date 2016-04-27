@@ -97,7 +97,7 @@ Beispiel 3: Inventar 1 Keule, 1 Schwert; Wiggle Waffenerfahrung 10 > Keule wird 
 Hier kann man mit dieser Mod differenziert auswählen, welche Items man im Lager lagern möchte.
 * Es wurde "Mineralien lagern" zu "Steine einlagern", "Kohle einlagern", "Eisen einlagern", "Gold einlagern", "Kristall einlagern".
 * Aus "Pilze einlagern" wurde "Pilzhüte einlagern" und "Pilzstämme einlagern".
-* Man kann zusätzlich "Waffen einlagern", "Werkzeuge einlagern" und "Tränke einlagern"
+* Man kann zusätzlich "Waffen einlagern", "Werkzeuge einlagern", "Tränke einlagern" und "Ringe einlagern"
 * Das obere Regal wird auch genutzt. ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=27))
 * Pro Regalplatz werden anstatt 3 Items 9 Items gelagert. ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=27))
 * Holzkiepen werden bei "Werkzeuge einlagern" auch eingelagert.
@@ -164,6 +164,7 @@ Es wird ein neues Transport-Item "Schubkarre" dem Spiel hinzugefügt ([nach Chri
 Es wird ein neues Gebäude "Steintür" hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=29#p48)). Man kann die Steintür im Steinmetz für 1x Pilzstamm und 3x Stein herstellen. Sie hat einen Hitpoint-Wert von 5. (Im Vergleich: Holztür hat einen Hitpoint-Wert von 3 und die Metalltür von 7)
 
 # SwitcherGeneratorDungeon
+Diese Mod fügt einen Game Manager in das F1 Menü (Hilfe) ein. Dort kann man die Generierung von Höhlen ein- und ausschalten.
 
 # Zwergenstatistik
 Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163))
