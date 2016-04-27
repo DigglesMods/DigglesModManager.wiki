@@ -77,7 +77,7 @@ Example 3: Inventory 1 Keule, 1 Sword; Dwarf Weapon Exp 10 > Keule will dropped
 
 # Lagerverbesserung (better storage)
 * you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
-* you can store: Weapons, Tools (also Pannier), Potions
+* you can store: Weapons, Tools (also Pannier), Potions, rings
 * more storage (9 per space, previously 3; and top shelf) - customizable
 
 # Powertrank (power potion)
@@ -109,6 +109,7 @@ You can produce rare resources.
 * produced in Stonemason (1x Fungus stem, 3x Stone) 
 
 # SwitcherGeneratorDungeon
+* It adds in the F1 menu a game manager where you can switch cave generation on and off.
 
 # Zwergenstatistik (Dwarf statistics)
 * Extended Dwarf statistics (sortable, more submenues)
