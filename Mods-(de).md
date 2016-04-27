@@ -163,6 +163,8 @@ Es wird ein neues Transport-Item "Schubkarre" dem Spiel hinzugefügt ([nach Chri
 # Steintür
 Es wird ein neues Gebäude "Steintür" hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=29#p48)). Man kann die Steintür im Steinmetz für 1x Pilzstamm und 3x Stein herstellen. Sie hat einen Hitpoint-Wert von 5. (Im Vergleich: Holztür hat einen Hitpoint-Wert von 3 und die Metalltür von 7)
 
+# SwitcherGeneratorDungeon
+
 # Zwergenstatistik
 Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163))
 * Im Untermenü "Standard" kann nach Name, Gesundheit, Ernährung, Aufmerksamkeit, Stimmung, Alter sortiert werden.
