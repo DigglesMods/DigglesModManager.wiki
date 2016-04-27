@@ -108,6 +108,8 @@ You can produce rare resources.
 * adds a door of stone (Hitpoints: 5; comparison: Wood: 3, Iron: 7)
 * produced in Stonemason (1x Fungus stem, 3x Stone) 
 
+# SwitcherGeneratorDungeon
+
 # Zwergenstatistik (Dwarf statistics)
 * Extended Dwarf statistics (sortable, more submenues)
 * [short description (german)](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163#p789)
