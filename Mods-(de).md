@@ -76,7 +76,7 @@ Wenn es aktiviert ist, werden keine Holzkiepen oder Große Holzkiepen (oder Schu
 * Werte können sein: True, False
 
 ### MULTIPLE_ITEMS
-Wenn es aktiviert ist, werden alle (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände bis auf einen abgeworfen.
+Wenn es aktiviert ist, werden alle bis (TOOLS, WEAPONS, MOVEMENT, TRANSPORT)-Gegenstände auf einen abgeworfen.
 * Typ: bool
 * Werte können sein: True, False
 
