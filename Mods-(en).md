@@ -109,7 +109,13 @@ You can produce rare resources.
 * produced in Stonemason (1x Fungus stem, 3x Stone) 
 
 # SwitcherGeneratorDungeon
-* It adds in the F1 menu a game manager where you can switch cave generation on and off.
+It adds in the F1 menu a game manager where you can
+* switch cave generation on and off
+* switch forest cave generation on and off
+* switch sulphur cave generation on and off
+* switch crystal cave generation on and off
+* switch lava cave generation on and off
+
 
 # Zwergenstatistik (Dwarf statistics)
 * Extended Dwarf statistics (sortable, more submenues)
