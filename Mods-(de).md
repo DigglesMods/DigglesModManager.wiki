@@ -164,7 +164,12 @@ Es wird ein neues Transport-Item "Schubkarre" dem Spiel hinzugefügt ([nach Chri
 Es wird ein neues Gebäude "Steintür" hinzugefügt ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=29#p48)). Man kann die Steintür im Steinmetz für 1x Pilzstamm und 3x Stein herstellen. Sie hat einen Hitpoint-Wert von 5. (Im Vergleich: Holztür hat einen Hitpoint-Wert von 3 und die Metalltür von 7)
 
 # SwitcherGeneratorDungeon
-Diese Mod fügt einen Game Manager in das F1 Menü (Hilfe) ein. Dort kann man die Generierung von Höhlen ein- und ausschalten.
+Diese Mod fügt einen Game Manager in das F1 Menü (Hilfe) ein. Dort kann man 
+* die Generierung von Höhlen (allgemein) ein- und ausschalten
+* die Generierung von Urwaldhöhlen ein- und ausschalten
+* die Generierung von Schwefelhöhlen ein- und ausschalten
+* die Generierung von Kristallhöhlen ein- und ausschalten
+* die Generierung von Lavahöhlen ein- und ausschalten
 
 # Zwergenstatistik
 Diese Mod erweitert die Zwergenstatistik um Sortierfunktionen. ([von zed2000](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=163))
