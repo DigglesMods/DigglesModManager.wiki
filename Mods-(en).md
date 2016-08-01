@@ -75,6 +75,9 @@ Example 3: Inventory 1 Keule, 1 Sword; Dwarf Weapon Exp 10 > Keule will dropped
 * Typ: bool
 * Values can be: True, False
 
+# DroppingResources
+
+
 # Lagerverbesserung (better storage)
 * you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
 * you can store: Weapons, Tools (also Pannier), Potions, rings
