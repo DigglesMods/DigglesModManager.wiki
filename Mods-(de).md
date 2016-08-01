@@ -93,6 +93,9 @@ Beispiel 3: Inventar 1 Keule, 1 Schwert; Wiggle Waffenerfahrung 10 > Keule wird 
 * Werte können sein: True, False
 
 
+# DroppingResources
+
+
 # Lagerverbesserung
 Hier kann man mit dieser Mod differenziert auswählen, welche Items man im Lager lagern möchte.
 * Es wurde "Mineralien lagern" zu "Steine einlagern", "Kohle einlagern", "Eisen einlagern", "Gold einlagern", "Kristall einlagern".
