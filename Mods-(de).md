@@ -94,6 +94,18 @@ Beispiel 3: Inventar 1 Keule, 1 Schwert; Wiggle Waffenerfahrung 10 > Keule wird 
 
 
 # DroppingResources
+Damit kann man die Drop-Chance beim Graben einstellen und man kann das Rohstoff-Dropping abhängig von der Zivilisationsstufe machen.
+
+### CIV_DROPS
+Wenn eingeschaltet, dann werden beim Graben in Abhängigkeit von einer besseren Zivilisationsstufe auch bessere Rohstoffe gedroppt. Dies bezieht sich auf den PvP-Modus (wo es auch schon vorher so war), die Sandbox und  die Kampagne.
+* Typ: bool
+* Werte können sein: True, False
+
+### DROP_CHANCE
+Gibt die Drop-Chance beim Graben in Prozent an.
+* Typ: int (Zahl)
+* Standard-Spiel-Wert: 4 (entspricht 4%)
+* Wertebereich: 1-100
 
 
 # Lagerverbesserung
