@@ -72,11 +72,22 @@ Example 2: Inventory 1 Keule, 1 Sword; Dwarf Weapon Exp 0 > Sword will dropped
 
 Example 3: Inventory 1 Keule, 1 Sword; Dwarf Weapon Exp 10 > Keule will dropped
 
-* Typ: bool
+* Type: bool
 * Values can be: True, False
 
 # DroppingResources
+Change dropping chance and let resources drop in dependence to your civilization level.
 
+### CIV_DROPS
+Drop better items with a better civilization level while digging. This works for PvP (worked before), sandbox and  campaign.
+* Type: bool
+* Values can be: True, False
+
+### DROP_CHANCE
+Drop chance while digging (percent)
+* Type: int
+* Standard-Game-Value: 4 (4%)
+* Numbers between: 1-100
 
 # Lagerverbesserung (better storage)
 * you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
