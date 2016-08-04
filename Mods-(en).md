@@ -123,7 +123,7 @@ You can produce rare resources.
 * produced in Stonemason (1x Fungus stem, 3x Stone) 
 
 # SwitcherGeneratorDungeon
-It adds in the F1 menu a game manager where you can
+Ideas from ([Abys aka iGilga](https://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188&p=1194&hilit=caves#p1194)) and ([Virgi](https://wiggles.ruka.at/forum/viewtopic.php?f=9&t=227#p1238)). It adds in the F1 menu a game manager where you can
 * switch cave generation on and off
 * switch forest cave generation on and off
 * switch sulphur cave generation on and off
