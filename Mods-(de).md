@@ -10,7 +10,7 @@ Die Obergrenze des Attributs GnomeAge beträgt 1.000.000 Spielsekunden (278 Spie
 ### Dauerschwangerschaft-Bug
 * in einigen Foren stand, dass die Wiggle-Damen manchmal verrückt spielen und dauerschwanger sind. ([foren-city.de](http://web.archive.org/web/20091001091555/http://wiggles.foren-city.de/topic,207,-wiggle-dauerschwanger.html), 
 [wiggles-kochstudio.de](http://web.archive.org/web/20040429203228/http://wiggles-kochstudio.de/forum/read.php?f=13&i=98&t=98), [forum-aktiv.de](http://wiggles.forum-aktiv.com/t4-dauerschwangerschaft))
-* Beim näheren Betrachten der z_spare_reprod.tcl ist mir aufgefallen, dass 2 mal das selbe Event evt_zwerg_birth deklariert wurde, jedoch nicht das evt_zwerg_birth_forced, dass jedoch aufgerufen wird.
+* Beim näheren Betrachten der z_spare_reprod.tcl ist mir aufgefallen, dass 2 mal das selbe Event evt_zwerg_birth deklariert wurde, jedoch nicht das evt_zwerg_birth_forced, das jedoch aufgerufen wird.
 
 -> Behoben, indem die Events nun korrekt deklariert wurden und noch eine Sicherheitsabfrage eingebaut wurde, sodass eine Wiggle-Dame bei einer Schwangerschaft nicht zweimal gebärt.
 
