@@ -22,6 +22,7 @@
 * Aufgabe: Finde heraus, wie der Multiplayer-Modus (Deathmatch, Counter Wiggles, Capture the Flag) zum Laufen gebracht werden kann.
 * [foren-city.de-Beitrag Seite 1](http://web.archive.org/web/20091219101910/http://wiggles.foren-city.de/topic,168,-wiggles-multiplayer.html)
 * [foren-city.de-Beitrag Seite 2](http://web.archive.org/web/20100305140937/http://wiggles.foren-city.de/topic,168,15,-wiggles-multiplayer.html)
+* [Recherche zum Multiplayermodus (wiggles.ruka.at)](https://wiggles.ruka.at/forum/viewtopic.php?f=10&t=200)
 
 ### Wiggle-Skin-Änderung
 * Die Kampagne mit anderen Wiggle Skins spielen
