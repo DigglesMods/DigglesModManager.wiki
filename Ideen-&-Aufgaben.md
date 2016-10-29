@@ -4,8 +4,12 @@
 * Produktionsstatistik Bug im Manager beheben (wenn Wiggle stirbt, der einen Erfahrungsbereich zugewiesen hatte, geht Manager nicht mehr) (existiert womöglich nicht mehr^^)
 * SpielEinstellungsMod erweitern um Pilz-Wachstum und Pilzausschüttung ([Pilz-Mod von SosTheKing](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=101))
 * Tip von Carsten Orthbandt: _"Wäre es nicht sicherer, das "normale" PatchDiff-Format zu benutzen? Die Suchen-Ersetzen-Methode ist u.U. zu unscharf, um Änderungen korrekt abzubilden. Sie benutzen ja schon Github und damit wohl auch git selbst. Das Format, dass "git diff" ausspuckt ist das reguläre patch-diff-Format."_
-* Auf JSON-Format umsteigen, um 'proprietäres' .dm abzulösen.
-* Auf github Mod-Client von Mods trennen. Jede Mod bekommt ein eigenes Repo.
+
+### Auf JSON-Format umsteigen, um 'proprietäres' .dm abzulösen.
+cech12: Finde ich sehr gut! Können wir gern machen
+
+### Auf github Mod-Client von Mods trennen. Jede Mod bekommt ein eigenes Repo. 
+cech12: Mhh, wäre vielleicht wirklich ganz gut. Problematisch könnte sein, dass dann die User beim Zusammenstellen ihrer Mods nicht alle finden und es werden ziemlich viele Repos für doch ziemlich kleine Mods.
 
 # Ideen & Bugs
 
