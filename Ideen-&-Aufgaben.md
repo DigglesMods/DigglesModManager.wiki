@@ -10,6 +10,7 @@ cech12: Finde ich sehr gut! Können wir gern machen
 
 ### Auf github Mod-Client von Mods trennen. Jede Mod bekommt ein eigenes Repo. 
 cech12: Mhh, wäre vielleicht wirklich ganz gut. Problematisch könnte sein, dass dann die User beim Zusammenstellen ihrer Mods nicht alle finden und es werden ziemlich viele Repos für doch ziemlich kleine Mods.
+
 aehrraid: Ja, die Repos wären möglicherweise überdimensioniert, korrekt. Aber zu dem Punkt Usability steht uns ja nichts im Wege, eine Binary mit allen Mods an einer einheitlichen Stelle anzubieten. Die Mods werden nur getrennt entwickelt. Eine Kompromisslösung wäre ein Repo nur für Mods und ein Repo nur für den Client.
 
 # Ideen & Bugs
