@@ -13,6 +13,9 @@ cech12: Mhh, wäre vielleicht wirklich ganz gut. Problematisch könnte sein, das
 
 aehrraid: Ja, die Repos wären möglicherweise überdimensioniert, korrekt. Aber zu dem Punkt Usability steht uns ja nichts im Wege, eine Binary mit allen Mods an einer einheitlichen Stelle anzubieten. Die Mods werden nur getrennt entwickelt. Eine Kompromisslösung wäre ein Repo nur für Mods und ein Repo nur für den Client.
 
+### GameValue und StdValue zusammenführen
+Die Verwendung im .dm-Format ist unklar. Der Wert ModVar.GameValue wird nie verwendet. Aktuell ist im JSON-Format nur ein Default-Value vorgesehen. Reicht der aus?
+
 # Ideen & Bugs
 
 ### Gebäude-Umzug-Bug
