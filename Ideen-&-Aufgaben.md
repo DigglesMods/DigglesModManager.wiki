@@ -14,16 +14,24 @@ cech12: Mhh, wäre vielleicht wirklich ganz gut. Problematisch könnte sein, das
 aehrraid: Ja, die Repos wären möglicherweise überdimensioniert, korrekt. Aber zu dem Punkt Usability steht uns ja nichts im Wege, eine Binary mit allen Mods an einer einheitlichen Stelle anzubieten. Die Mods werden nur getrennt entwickelt. Eine Kompromisslösung wäre ein Repo nur für Mods und ein Repo nur für den Client.
 
 ### GameValue und StdValue zusammenführen
-Die Verwendung im .dm-Format ist unklar. Der Wert ModVar.GameValue wird nie verwendet. Aktuell ist im JSON-Format nur ein Default-Value vorgesehen. Reicht der aus?
+aehrraid: Die Verwendung im .dm-Format ist unklar. Der Wert ModVar.GameValue wird nie verwendet. Aktuell ist im JSON-Format nur ein Default-Value vorgesehen. Reicht der aus?
+
+cech12: Ja das stimmt. Die Idee hinter der Unterscheidung war ursprünglich, dass man 2 Buttons hat (Standard und GameValue). Die Standardwerte sind die Standard-Einstellungen der Mod (bspw. beim Lager, dass alles aufgeteilt ist und 9 Items pro Inventarplatz). Die GameValues sind die Werte ohne Mod (also nichts aufgeteilt, 3 Items pro Inventarplatz) Das hat sich aber für viele Werte nicht angeboten, da die Werte erst durch die Mods dazukamen.
 
 ### Zentrale Nachschlageseite für alle Mods 
-Es wäre gut, wenn es eine Seite (im Wiki) gäbe, auf der die Informationen zu allen Mods zusammengefasst wären. Diese Seite könnte man möglicherweise aus den Wiki-Einträgen der Mod-Repos zusammenbauen.
+aehrraid: Es wäre gut, wenn es eine Seite (im Wiki) gäbe, auf der die Informationen zu allen Mods zusammengefasst wären. Diese Seite könnte man möglicherweise aus den Wiki-Einträgen der Mod-Repos zusammenbauen.
+
+cech12: Ich wäre eher dafür, dass es pro Mod eine Seite gibt und dann vielleicht noch eine Auflistungsseite, wo auf alle Einzelseiten verlinkt wird.
 
 ### Hilfe-Links Mods
-Im Client wäre ein Funktion gut, mit der man die Hilfe/Beschreibungsseite der Mod hier auf github ansteuern kann. Mindestens wäre aber ein zentraler Link gut.
+aehrraid: Im Client wäre eine Funktion gut, mit der man die Hilfe/Beschreibungsseite der Mod hier auf github ansteuern kann. Mindestens wäre aber ein zentraler Link gut.
+
+cech12: Ja, das wollte ich in dem Atemzug auch ansprechen. Also Ideal wäre so eine Art Kurzinformation pro Mod, die Am Ende einen Link zu Mod-Info-Seite hat. Wenn wir diese Github-Pages nutzen, könnte man dort für jede Mod eine Seite einrichten, die dann simpel ansteuerbar ist.
 
 ### Build-Prozess zum Verpacken aller Mods
-Bei der Auslieferung einer neuen Version von DigglesModManager sollten alle mods mitgeliefert werden. Ein Skript, das alle Mods aller Repos in einen Ordner "Mods" zusammenpackt, wäre hilfreich.
+aehrraid: Bei der Auslieferung einer neuen Version von DigglesModManager sollten alle mods mitgeliefert werden. Ein Skript, das alle Mods aller Repos in einen Ordner "Mods" zusammenpackt, wäre hilfreich.
+
+cech12: Sinnvoll!
 
 # Ideen & Bugs
 
