@@ -16,6 +16,15 @@ aehrraid: Ja, die Repos wären möglicherweise überdimensioniert, korrekt. Aber
 ### GameValue und StdValue zusammenführen
 Die Verwendung im .dm-Format ist unklar. Der Wert ModVar.GameValue wird nie verwendet. Aktuell ist im JSON-Format nur ein Default-Value vorgesehen. Reicht der aus?
 
+### Zentrale Nachschlageseite für alle Mods 
+Es wäre gut, wenn es eine Seite (im Wiki) gäbe, auf der die Informationen zu allen Mods zusammengefasst wären. Diese Seite könnte man möglicherweise aus den Wiki-Einträgen der Mod-Repos zusammenbauen.
+
+### Hilfe-Links Mods
+Im Client wäre ein Funktion gut, mit der man die Hilfe/Beschreibungsseite der Mod hier auf github ansteuern kann. Mindestens wäre aber ein zentraler Link gut.
+
+### Build-Prozess zum Verpacken aller Mods
+Bei der Auslieferung einer neuen Version von DigglesModManager sollten alle mods mitgeliefert werden. Ein Skript, das alle Mods aller Repos in einen Ordner "Mods" zusammenpackt, wäre hilfreich.
+
 # Ideen & Bugs
 
 ### Gebäude-Umzug-Bug
