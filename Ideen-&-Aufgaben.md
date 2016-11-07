@@ -33,6 +33,10 @@ aehrraid: Bei der Auslieferung einer neuen Version von DigglesModManager sollten
 
 cech12: Sinnvoll!
 
+### Download der Mods im Client
+
+cech12: Es wäre cool, wenn man nicht per Mods.zip die Mods downloadet, sondern im ModManager die Mods, die man haben möchte, einzeln herunterladen könnte. Und vielleicht auch bei Updates der einzelnen Mods informiert werden würde. 
+
 # Ideen & Bugs
 
 ### Gebäude-Umzug-Bug
