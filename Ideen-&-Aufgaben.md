@@ -39,10 +39,16 @@ cech12: Es wäre cool, wenn man nicht per Mods.zip die Mods downloadet, sondern 
 
 # Ideen & Bugs
 
+### Stimmung der Zwerge
+* Mit höherem Zeitalter werden die Wiggles immer anspruchsvoller 
+* Überlegen, wie man das nicht zur Frustration führen lässt
+* [Details zu dem Problem sind im Forum zu finden. (wiggles.ruka.at)](https://wiggles.ruka.at/forum/viewtopic.php?f=3&t=58&start=10)
+
 ### Gebäude-Umzug-Bug
 * Nach einem Umzug in eine neue Welt werden zurückgelassene Gebäude nicht gelöscht
 * [Beschreibung im alten wiggles-kochstudio.de Beitrag 3](http://web.archive.org/web/20040429203228/http://wiggles-kochstudio.de/forum/read.php?f=13&i=98&t=98)
 * Aufgabe: Bug beheben in der BugFix-Mod
+Nach Tests: Das Problem scheint nicht mehr aufztreten. Vielleicht wurde das in einem Patch behoben.
 
 ### Wiggle-Aufgaben-Vergessen-Bug?
 * Problem beim Aufbauen/Abbauen von Gebäuden in späteren Welten ([wiggles.kochstudio.de](http://web.archive.org/web/20040531131942/http://wiggles-kochstudio.de/forum/read.php?f=28&i=2456&t=2456), [wiggles-kochstudio.de](http://web.archive.org/web/20040429203228/http://wiggles-kochstudio.de/forum/read.php?f=13&i=98&t=98))
