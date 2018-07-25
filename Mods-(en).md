@@ -89,8 +89,8 @@ Drop chance while digging (percent)
 * Standard-Game-Value: 4 (4%)
 * Numbers between: 1-100
 
-# Better Storage
-An extension and an improvement of the storage building. [Here a detailed description.](https://github.com/DigglesMods/BetterStorage/wiki#english)
+# BetterStorage
+An extension and an improvement of the storage building. Detailed description in [BetterStorage wiki](https://github.com/DigglesMods/BetterStorage/wiki#english).
 
 # Powertrank (power potion)
 * Add a new Item, producible in brewery.
@@ -103,14 +103,7 @@ Extended production statistics ([from zed2000](http://wiggles.ruka.at/forum/view
 Removes the black frame from the Game.
 
 # RareResources
-You can produce rare resources.
-* Stonemason: 9 Stone > 1 Iron Ore
-* Smeltery: 9 Fungus stem > 1 Coal
-* Smeltery: 9 Iron Ore > 1 Gold Ore
-* Furnace: 6 Stone > 1 Iron Ore
-* Furnace: 6 Fungus stem > 1 Coal
-* Steam Hammer: 6 Iron Ore > 1 Gold Ore
-* Steam Hammer: 6 Coal > 1 Crystal Ore
+Possibility to produce resources. Detailed description in [RareResources wiki](https://github.com/DigglesMods/RareResources/wiki#english).
 
 # Schubkarre (Barrow)
 * adds a hand barrow that adds 6 Slots to Dwarf inventory (additional to pannier)
