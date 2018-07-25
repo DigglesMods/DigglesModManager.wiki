@@ -9,31 +9,7 @@
 * Dwarf statistics, one function was declare twice.
 
 # ChangeGameSettings
-Change some game settings:
-### MAX_AGE 
-Changes the max age of the dwarfs
-* Type: int
-* Standard-Game-Value: 24
-* Numbers between: 12-999
-
-### POP_SOLL
-![Grafic of dwarf population](http://wiggles.ruka.at/forum/download/file.php?id=44)
-Moves the population border. That means you can set how much dwarf you can have at the same time. (You move the graph from 0,6 up or down)
-* Type: int
-* Standard-Game-Value: 22
-* Numbers between: 18-99
-
-### MIN_EXP
-Changes the beginning experience maximum of dwarfs. (the value will multiply with 100) Attention: The value must not be greater than MAX_EXP!
-* Typ: int
-* Standard-Game-Value: 1 (is 100 in game)
-* Numbers between: 1-999
-
-### MAX_EXP
-Changes the experience maximum of dwarfs. (the value will multiply with 100) Attention: The value must not be smaller than MIN_EXP!
-* Typ: int
-* Standard-Game-Value: 2 (is 200 in game)
-* Numbers between: 1-999
+Change some game settings. Detailed description in [ChangeGameSettings wiki](https://github.com/DigglesMods/ChangeGameSettings/wiki#english).
 
 # CommandF9
 Changes the F9 command. Idea from Abys ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)). 
