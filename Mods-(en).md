@@ -89,10 +89,8 @@ Drop chance while digging (percent)
 * Standard-Game-Value: 4 (4%)
 * Numbers between: 1-100
 
-# Lagerverbesserung (better storage)
-* you can store separate: Stone, Cole, Iron, Gold, Crystal, Mushroom hat and Mushroom trunk
-* you can store: Weapons, Tools (also Pannier), Potions, rings
-* more storage (9 per space, previously 3; and top shelf) - customizable
+# Better Storage
+An extension and an improvement of the storage building. [Here a detailed description.](https://github.com/DigglesMods/BetterStorage/wiki#english)
 
 # Powertrank (power potion)
 * Add a new Item, producible in brewery.
