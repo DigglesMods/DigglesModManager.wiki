@@ -26,31 +26,7 @@ Die Obergrenze des Attributs GnomeAge beträgt 1.000.000 Spielsekunden (278 Spie
 
 
 # ChangeGameSettings
-Man kann Einstellungen an Spiel-Werten vornehmen:
-### MAX_AGE 
-Verändert das Maximal-Alter der Wiggle.
-* Typ: int (Zahl)
-* Standard-Spiel-Wert: 24
-* Wertebereich: 12-999
-
-### POP_SOLL
-![Grafik zur Visualisierung der Population](http://wiggles.ruka.at/forum/download/file.php?id=44)
-Verschiebt die Populationsgrenze. D. h. man kann bestimmen, wie viele Wiggle man gleichzeitig haben kann. (Man verschiebt die waagerechte Linie ab 0,6 nach oben oder unten)
-* Typ: int (Zahl)
-* Standard-Spiel-Wert: 22
-* Wertebereich: 18-99
-
-### MIN_EXP
-Verändert das Start-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nicht größer als MAX_EXP sein! (es werden noch zwei Nullen der Zahl hinzugefügt)
-* Typ: int (Zahl)
-* Standard-Spiel-Wert: 1 (entspricht 100 im Spiel)
-* Wertebereich: 1-999
-
-### MAX_EXP
-Verändert das Maximal-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nicht kleiner als MIN_EXP sein! (es werden noch zwei Nullen der Zahl hinzugefügt)
-* Typ: int (Zahl)
-* Standard-Spiel-Wert: 2 (entspricht 200 im Spiel)
-* Wertebereich: 1-999
+Man kann Einstellungen an Spiel-Werten vornehmen. Mehr Informationen im [ChangeGameSettings-Wiki](https://github.com/DigglesMods/ChangeGameSettings/wiki#deutsch). 
 
 # CommandF9
 Ändert das F9-Kommando. Idee von Abys ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)). 
