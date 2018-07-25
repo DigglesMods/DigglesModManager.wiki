@@ -109,7 +109,7 @@ Gibt die Drop-Chance beim Graben in Prozent an.
 
 
 # Lagerverbesserung
-Erweiterung und Verbesserung des Lagers. [Hier eine genauere Beschreibung.](https://github.com/DigglesMods/BetterStorage/wiki#deutsch)
+Erweiterung und Verbesserung des Lagers. Mehr Informationen im [BetterStorage-Wiki](https://github.com/DigglesMods/BetterStorage/wiki#deutsch).
 
 # Powertrank
 Fügt dem Spiel ein neues Item "Powertrank" hinzu ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=72)). Es sieht aus wie Bier und kann auch in der Brauerei hergestellt werden (1x Pilzstamm, 6x Raupe). Die Werte sind besser als beim Bier:
@@ -132,14 +132,7 @@ Das Untermenü **Manager** funktioniert nicht mehr, wenn ein Zwerg stirbt, für 
 Entfernt den abgerundeten schwarzen Rand des Spiels.
 
 # RareResources
-Man kann damit selbst seltene Ressourcen herstellen. ([nach Chris1231 Anleitung](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=41))
-* Steinmetz aus 9 Steinen > 1 Eisenerz
-* Schmelze aus 9 Pilzstamm > 1 Kohle
-* Schmelze aus 9 Eisenerz > 1 Golderz
-* Hochofen aus 6 Stein > 1 Eisenerz
-* Hochofen aus 6 Pilzstamm > 1 Kohle
-* Dampfhammer aus 6 Eisenerz > 1 Golderz
-* Dampfhammer aus 6 Kohle > 1 Kristallerz
+Ermöglicht das Herstellen von Ressourcen. Mehr Informationen im [RareResources-Wiki](https://github.com/DigglesMods/RareResources/wiki#deutsch).
 
 Kleiner Zusatz:
 * beim Hochofen kam an der Seite immer ein Eisen-Barren heraus. Hier wurde bei der Kohleherstellung ein Kohlestück und bei der Eisenerzherstellung ein Eisenerzstück eingefügt.
