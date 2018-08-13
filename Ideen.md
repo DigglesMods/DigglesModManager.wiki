@@ -45,6 +45,7 @@ Nach Tests: Das Problem scheint nicht mehr aufztreten. Vielleicht wurde das in e
 * [foren-city.de Beitrag](http://web.archive.org/web/20090519045732/http://wiggles.foren-city.de/topic,95,-mod-clan-mod.html)
 * Achtung es gab einige Probleme in der Kampagne
 * Aufgabe: Mod erstellen
+* Vielleicht etwas einfachere Art: [wiggles.sux.cz](https://translate.google.com/translate?hl=en&sl=auto&tl=de&u=http%3A%2F%2Fwiggles.sux.cz%2Ftema%2F10920-scripty-aneb-menime-svet)
 
 ### weitere Ideen:
 * Sonnenbillen-Mod ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=71#p271))
