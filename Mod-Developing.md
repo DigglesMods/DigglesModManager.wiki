@@ -206,6 +206,7 @@ The simple one is the copy mode. You put a file in your mod directory that shoul
 
 ## Change Format
 The change mode is a bit tricky, but important to ensure the compatibility of the different mods. When you only want to change a single line in a .tcl file, you do not have to copy the whole file. You can create a change file and define the change. 
+
 For example: You want to change the file "Data/Scripts/misc/techtreetunes.tcl". So you create the following file:
 "Mods/YOURMODNAME/Data/Scripts/misc/change_techtreetunes.tcl"
 The "**change_**" at the beginning of the filename gives the signal to DigglesModManager, that you want to change the file and not to copy it.
