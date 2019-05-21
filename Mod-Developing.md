@@ -211,13 +211,56 @@ For example: You want to change the file "Data/Scripts/misc/techtreetunes.tcl". 
 "Mods/YOURMODNAME/Data/Scripts/misc/change_techtreetunes.tcl"
 The "**change_**" at the beginning of the filename gives the signal to DigglesModManager, that you want to change the file and not to copy it.
 
-Inside your change file, you can define the following commands
+Inside your change file, you can define multiple commands. Every command begins with a **$start** line and ends with a **$end** line. Every command line should be on a single line. The following commands are possible. 
 
 ### Before - Put
+After the **$before** line, you can define the string, that is searched in the original file. After the **$put** line you can define, what string should added _before_ the searched string. The strings can be more than one line. Then you have to add also the tabs or spaces at the beginning of the lines to find the string correctly. 
+
+	$start
+	$before
+	"Grosse_Holzkiepe" {
+	$put
+	"Schubkarren" {
+			set tttmaterial_Schubkarren		{Pilzstamm Pilzstamm Pilzstamm Pilzstamm Eisen}
+			set tttinvent_Schubkarren			{{exp_Holz 0.19} {exp_Transport 0.25}}
+			set tttgain_Schubkarren				{{exp_Holz 0.04}}
+			set tttinfluence_Schubkarren		{{exp_Holz 0.3}}
+		}
+		
+	$end
+
+This command adds before the string ""Grosse_Holzkiepe" {" the string ""Schubkarren" {...}" with an empty line at the end. So the string in the original game file after modding looks like this:
+ 
+	"Schubkarren" {
+			set tttmaterial_Schubkarren		{Pilzstamm Pilzstamm Pilzstamm Pilzstamm Eisen}
+			set tttinvent_Schubkarren			{{exp_Holz 0.19} {exp_Transport 0.25}}
+			set tttgain_Schubkarren				{{exp_Holz 0.04}}
+			set tttinfluence_Schubkarren		{{exp_Holz 0.3}}
+		}
+	"Grosse_Holzkiepe" {
 
 ### After - Put
+After the **$after** line, you can define the string, that is searched in the original file. After the **$put** line you can define, what string should added _after_ the searched string. The strings can be more than one line. Then you have to add also the tabs or spaces at the beginning of the lines to find the string correctly.
+
+	$start
+	$after
+	set tttitems_Saegewerk				{
+	$put
+	Schubkarren 
+	$end
+
+This command adds after the string "set tttitems_Saegewerk {" the string "Schubkarren". So the string in the original game file after modding looks like this: 
+
+	set tttitems_Saegewerk {Schubkarren
 
 ### Replace - With
+
+	$start
+	$replace 
+	Schubkarren food transport
+	$with
+	Schubkarren wood transport
+	$end
 
 ### Usage of Variables
 
