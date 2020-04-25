@@ -1,3 +1,10 @@
+# Mod Ideen
+* AI-Verbesserung: Gegner etwas schlauer machen
+* Schwierigkeitsgrad erhöhen mit Zufallsevents. Bspw. Trolle oder andere Monster greifen dein Lager an oder spawnen in nicht aufgedecktem Gebiet
+* Sonnenbillen-Mod ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=71#p271))
+* Texturen verbessern (siehe auch [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=7&t=98) [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=56)) Hierzu gibt es schon eine Mod, die bei mir aber zu Abstürzen geführt hat: DigglesHdMod
+* [SammelThread im alten foren-city.de-Forum](http://web.archive.org/web/20090519021049/http://wiggles.foren-city.de/topic,94,-modding-vorschlaege.html)
+
 # Diskussionen
 
 ### GameValue und StdValue zusammenführen
@@ -47,7 +54,3 @@ Nach Tests: Das Problem scheint nicht mehr aufztreten. Vielleicht wurde das in e
 * Aufgabe: Mod erstellen
 * Vielleicht etwas einfachere Art ([Issue #22](https://github.com/DigglesMods/DigglesModManager/issues/22)): [wiggles.sux.cz](https://translate.google.com/translate?hl=en&sl=auto&tl=de&u=http%3A%2F%2Fwiggles.sux.cz%2Ftema%2F10920-scripty-aneb-menime-svet)
 
-### weitere Ideen:
-* Sonnenbillen-Mod ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=71#p271))
-* Texturen verbessern (siehe auch [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=7&t=98) [wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=10&t=56))
-* [SammelThread im alten foren-city.de-Forum](http://web.archive.org/web/20090519021049/http://wiggles.foren-city.de/topic,94,-modding-vorschlaege.html)
