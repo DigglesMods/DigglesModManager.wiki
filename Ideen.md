@@ -40,6 +40,11 @@ Nach Tests: Das Problem scheint nicht mehr aufztreten. Vielleicht wurde das in e
 * Wenn die Bar voll ist, teilt die Bedienung nicht mehr Bier aus.
 * Aufgabe: Finde heraus, was es damit auf sich hat.
 
+### 2 Waffen benutzen
+* Ein Wiggle soll 2 Waffen benutzen können. 
+* Hat wohl schon optisch funktioniert, leider fehlen die Dateien. [foren-city.de](http://web.archive.org/web/20090519045727/http://wiggles.foren-city.de/topic,89,-zwei-waffen-benutzen.html) 
+* Betroffene Dateien: Wiggles\Data\Scripts\classes\items\waffen.tcl & Wiggles\Data\Scripts\init\fight.tcl
+
 ### Multiplayer-Mod
 * Aufgabe: Finde heraus, wie der Multiplayer-Modus (Deathmatch, Counter Wiggles, Capture the Flag) zum Laufen gebracht werden kann.
 * [foren-city.de-Beitrag Seite 1](http://web.archive.org/web/20091219101910/http://wiggles.foren-city.de/topic,168,-wiggles-multiplayer.html)
